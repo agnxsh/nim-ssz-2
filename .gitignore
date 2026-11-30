@@ -1,0 +1,6 @@
+nimcache
+*.exe
+build/
+*.paths
+nimble.develop
+nimble.paths
